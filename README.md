@@ -25,9 +25,6 @@
 
 <br/>
 
-<!-- ===== GIF DE GATITO (DECORATIVO) ===== -->
-<img src="https://media.giphy.com/media/JIX9t2j0ZTN9S/giphy.gif" width="220" alt="Cat typing gif" />
-
 </div>
 
 <!-- ===== SEPARADOR ANIMADO ===== -->
@@ -36,14 +33,11 @@
 <!-- ===== SECCIÓN: SOBRE MÍ ===== -->
 ## <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f44b/512.gif" width="28" /> About Me
 
-<!-- GIF de gatito alineado a la derecha -->
-<img align="right" src="https://media.giphy.com/media/mlvseq9yvZhba/giphy.gif" width="180" alt="Cute coding cat gif" />
-
 <!-- Texto de presentación personal -->
 I'm Carlos Valentín, a Multiplatform Application Development (DAM) student based in Spain. 🇪🇸
 
 <!-- GIF decorativo pequeño -->
-<img src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="100">
+<img align="right" src="https://user-images.githubusercontent.com/74038190/216649417-9acc58df-9186-4132-ad43-819a57babb67.gif" width="200">
 
 <!-- Descripción breve -->
 I enjoy building software, experimenting with new technologies and understanding how systems work under the hood. 💻✨
@@ -56,12 +50,6 @@ I enjoy building software, experimenting with new technologies and understanding
 - 🔐 **Currently exploring:** Cybersecurity, virtualization and local AI.
 
 <br clear="both"/>
-
-<!-- ===== GIFS DE GATITOS (DECORACIÓN EXTRA) ===== -->
-<div align="center">
-  <img src="https://media.giphy.com/media/VbnUQpnihPSIgIXuZv/giphy.gif" width="260" alt="Cat at computer gif" />
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="260" alt="Funny cat gif" />
-</div>
 
 <!-- ===== SEPARADOR ANIMADO ===== -->
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
@@ -220,8 +208,7 @@ A web development project focused on building web interfaces. 🎨
 
 <!-- ===== GIFS DE GATITOS (DECORACIÓN EXTRA) ===== -->
 <div align="center">
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" width="260" alt="Cat coding gif" />
-  <img src="https://media.giphy.com/media/aNqEFrYVnsS52/giphy.gif" width="260" alt="Cat typing fast gif" />
+  <img src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" width="500" alt="Cat coding gif" />
 </div>
 
 <!-- ===== SEPARADOR ANIMADO ===== -->
