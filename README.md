@@ -206,7 +206,7 @@ A web development project focused on building web interfaces. 🎨
 
 <br/>
 
-<!-- ===== GIFS DE GATITOS (DECORACIÓN EXTRA) ===== -->
+<!-- ===== GIFS DE CHICA CODEANDO (DECORACIÓN EXTRA) ===== -->
 <div align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" width="500" alt="Cat coding gif" />
 </div>
@@ -231,8 +231,7 @@ A web development project focused on building web interfaces. 🎨
 
 <!-- ===== GIFS DE GATITOS (DECORACIÓN EXTRA) ===== -->
 <div align="center">
-  <img src="https://media.giphy.com/media/3oriO0OEd9QIDdllqo/giphy.gif" width="280" alt="Cute cat gif" />
-  <img src="https://media.giphy.com/media/MDJ9IbxxvDUQM/giphy.gif" width="280" alt="Cat playing gif" />
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbWQ5bTViaDBya21kdjNkbm11YWp1MGlpeGw1aHJnangxNGl6YzY1ayZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/PhuB8hUKMAETXxOd6A/giphy.gif" width="500" alt="All Might" />
 </div>
 
 <!-- ===== SEPARADOR ANIMADO ===== -->
@@ -259,9 +258,7 @@ A web development project focused on building web interfaces. 🎨
 
 <!-- ===== GIFS DE GATITOS (DECORACIÓN FINAL) ===== -->
 <div align="center">
-  <img src="https://media.giphy.com/media/lJNoBCvQYp7nq/giphy.gif" width="240" alt="Cat gif" />
   <img src="https://media.giphy.com/media/12PA1eI8FBqEBa/giphy.gif" width="240" alt="Cat gif" />
-  <img src="https://media.giphy.com/media/ICOgUNjpvO0PC/giphy.gif" width="240" alt="Cat gif" />
 </div>
 
 <!-- ===== SEPARADOR ANIMADO ===== -->
