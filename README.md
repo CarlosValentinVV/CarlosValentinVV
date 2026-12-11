@@ -31,10 +31,6 @@ I enjoy building software, experimenting with new technologies and understanding
 
 [![Languages](https://skillicons.dev/icons?i=java,cs,kotlin,ts,js,php,html,css&theme=dark)](https://skillicons.dev)
 
-### Frameworks & Engines
-
-[![Frameworks](https://skillicons.dev/icons?i=angular,unity,wordpress&theme=dark)](https://skillicons.dev)
-
 ### Databases & Infrastructure
 
 [![Infrastructure](https://skillicons.dev/icons?i=postgres,docker,linux,ubuntu,git,github,githubactions&theme=dark)](https://skillicons.dev)
