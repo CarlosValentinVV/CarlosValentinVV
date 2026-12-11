@@ -9,7 +9,7 @@
 ![Followers](https://img.shields.io/github/followers/CarlosValentinVV?style=for-the-badge&logo=github&color=2563eb)
 ![Profile Views](https://komarev.com/ghpvc/?username=CarlosValentinVV&style=for-the-badge&color=2563eb)
 
-</div>
+<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
 
 ## About Me
 
@@ -159,6 +159,9 @@ A web development project focused on building web interfaces.
 <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=CarlosValentinVV&theme=github_dark&utcOffset=1" />
 
 </div>
+
+[<img width="960" height="540" alt="image" src="https://github.com/user-attachments/assets/5ac2c487-5697-469c-9583-ed1ba973ed56" />
+](https://private-user-images.githubusercontent.com/74038190/242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTcwMDg5NTIsIm5iZiI6MTc5NzAwODY1MiwicGF0aCI6Ii83NDAzODE5MC8yNDIzOTA1MjQtMGM3ZWI2ZWQtNjYzYi00Y2U0LWJmYmQtMTgyMzlhMzhiYTFiLmdpZj9YLUFtei1BbGdvcml0aG09QVdTNC1ITUFDLVNIQTI1NiZYLUFtei1DcmVkZW50aWFsPUFLSUFWQ09EWUxTQTUzUFFLNFpBJTJGMjAyNjEyMTElMkZ1cy1lYXN0LTElMkZzMyUyRmF3czRfcmVxdWVzdCZYLUFtei1EYXRlPTIwMjYxMjExVDE3MDQxMlomWC1BbXotRXhwaXJlcz0zMDAmWC1BbXotU2lnbmF0dXJlPWNjM2ZlMWY3YjA3NTNiYjA1ZTI3NzAyYjhjZDY4YzcxNmJkZjFjNzUwYTM5ZmU1ZDkxODYxMGYyNTdlNjhjMTgmWC1BbXotU2lnbmVkSGVhZGVycz1ob3N0JnJlc3BvbnNlLWNvbnRlbnQtdHlwZT1pbWFnZSUyRmdpZiJ9.utAd1WaX5PcloC4XBio6bENKyrv0ymdSBy5S2u4kfUI)
 
 ## Contribution Activity
 
