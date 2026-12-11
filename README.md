@@ -208,7 +208,7 @@ A web development project focused on building web interfaces. 🎨
 
 <!-- ===== GIFS DE CHICA CODEANDO (DECORACIÓN EXTRA) ===== -->
 <div align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" width="500" alt="Cat coding gif" />
+  <img src="https://user-images.githubusercontent.com/74038190/212747903-e9bdf048-2dc8-41f9-b973-0e72ff07bfba.gif" width="500" alt="Girl Coding" />
 </div>
 
 <!-- ===== SEPARADOR ANIMADO ===== -->
@@ -258,7 +258,7 @@ A web development project focused on building web interfaces. 🎨
 
 <!-- ===== GIFS DE GATITOS (DECORACIÓN FINAL) ===== -->
 <div align="center">
-  <img src="https://media.giphy.com/media/12PA1eI8FBqEBa/giphy.gif" width="240" alt="Cat gif" />
+  <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGUwc2Jhc2NvcmEyazQ5M2hvamM5YmtibXZiOWp4djcyMHhnY2V4ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/QHE5gWI0QjqF2/giphy.gif" width="400" alt="Coding" />
 </div>
 
 <!-- ===== SEPARADOR ANIMADO ===== -->
@@ -266,9 +266,6 @@ A web development project focused on building web interfaces. 🎨
 
 <!-- ===== PIE DE PÁGINA / CIERRE ===== -->
 <div align="center">
-
-<!-- GIF de despedida -->
-<img src="https://user-images.githubusercontent.com/74038190/216649426-0c2ee152-84d8-4707-85c4-27a378d2f78a.gif" width="120" alt="Thanks gif" />
 
 <!-- Mensaje final -->
 ### ✨🐱 Always learning. Always building. 🐱✨
